@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Vibrant Birla White Cyan Blue Background (#0080FF) -->
+  <rect width="400" height="400" fill="#0080FF" rx="0"/>
+
+  <g transform="translate(45, 60)">
+    <!-- Right side Skyscraper Towers (Upper Right) -->
+    <g fill="#FFFFFF" transform="translate(195, 20)">
+      <!-- Left Skyscraper Tower -->
+      <path d="M 35 0 L 75 25 L 75 160 L 35 160 Z" />
+      <!-- Window grid slots for Left Tower -->
+      <path d="M 39 32 H 71 M 39 42 H 71 M 39 52 H 71 M 39 62 H 71 M 39 72 H 71 M 39 82 H 71 M 39 92 H 71 M 39 102 H 71 M 39 112 H 71 M 39 122 H 71 M 39 132 H 71 M 39 142 H 71" stroke="#0080FF" stroke-width="3" stroke-linecap="square"/>
+
+      <!-- Right Skyscraper Tower (Slightly shorter) -->
+      <path d="M 85 40 L 125 60 L 125 160 L 85 160 Z" />
+      <!-- Window grid slots for Right Tower -->
+      <path d="M 89 68 H 121 M 89 78 H 121 M 89 88 H 121 M 89 98 H 121 M 89 108 H 121 M 89 118 H 121 M 89 128 H 121 M 89 138 H 121 M 89 148 H 121" stroke="#0080FF" stroke-width="3" stroke-linecap="square"/>
+    </g>
+
+    <!-- Stacked Heavy White Typography: Birla White -->
+    <g fill="#FFFFFF">
+      <!-- "Birla" -->
+      <text x="0" y="115" font-family="'Arial Black', 'Helvetica Neue', 'Impact', sans-serif" font-weight="900" font-size="88" letter-spacing="-2">Birla</text>
+      <!-- "White" -->
+      <text x="0" y="210" font-family="'Arial Black', 'Helvetica Neue', 'Impact', sans-serif" font-weight="900" font-size="96" letter-spacing="-2">White</text>
+    </g>
+  </g>
+</svg>

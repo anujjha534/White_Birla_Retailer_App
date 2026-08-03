@@ -1,0 +1,11 @@
+{
+  "name": "Remix Birla White Retailer Application",
+  "description": "Official B2B Retailer Application for Birla White building solutions - stock ordering, scheme rewards, bag QR scanning, complaints, and product catalogue.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

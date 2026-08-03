@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="adityaSun1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E51937" />
+      <stop offset="100%" stop-color="#A80D25" />
+    </linearGradient>
+    <linearGradient id="adityaSun2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5500" />
+      <stop offset="100%" stop-color="#D93800" />
+    </linearGradient>
+    <linearGradient id="adityaSun3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC800" />
+      <stop offset="100%" stop-color="#E59900" />
+    </linearGradient>
+    <filter id="logoGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Aditya Birla Group Sunburst Emblem -->
+  <g transform="translate(10, 10)">
+    <!-- Outer Red Rays -->
+    <path d="M 50 10 L 58 35 L 50 50 L 42 35 Z" fill="url(#adityaSun1)" />
+    <path d="M 50 90 L 58 65 L 50 50 L 42 65 Z" fill="url(#adityaSun1)" />
+    <path d="M 10 50 L 35 42 L 50 50 L 35 58 Z" fill="url(#adityaSun1)" />
+    <path d="M 90 50 L 65 42 L 50 50 L 65 58 Z" fill="url(#adityaSun1)" />
+    
+    <!-- Diagonal Orange Rays -->
+    <path d="M 22 22 L 40 38 L 50 50 L 34 46 Z" fill="url(#adityaSun2)" />
+    <path d="M 78 22 L 60 38 L 50 50 L 66 46 Z" fill="url(#adityaSun2)" />
+    <path d="M 22 78 L 40 62 L 50 50 L 34 54 Z" fill="url(#adityaSun2)" />
+    <path d="M 78 78 L 60 62 L 50 50 L 66 54 Z" fill="url(#adityaSun2)" />
+
+    <!-- Inner Golden Core Ring & Rays -->
+    <circle cx="50" cy="50" r="18" fill="url(#adityaSun3)" />
+    <circle cx="50" cy="50" r="10" fill="#FFFFFF" />
+    <circle cx="50" cy="50" r="6" fill="#C4161C" />
+  </g>
+
+  <!-- Text Group: BIRLA WHITE -->
+  <g transform="translate(115, 20)">
+    <!-- Top Corporate Parent Tag -->
+    <text x="0" y="16" font-family="'Times New Roman', Georgia, serif" font-weight="bold" font-size="13" letter-spacing="3" fill="#D9232A">
+      ADITYA BIRLA GROUP
+    </text>
+
+    <!-- Main Title BIRLA WHITE -->
+    <text x="0" y="52" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="36" letter-spacing="1" fill="#002244">
+      BIRLA <tspan fill="#0055A5">WHITE</tspan>
+    </text>
+
+    <!-- Underline Accent Bar -->
+    <rect x="0" y="60" width="310" height="3" fill="#FFC800" rx="1.5" />
+
+    <!-- Subtitle Tagline -->
+    <text x="0" y="78" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="11" letter-spacing="2" fill="#556677">
+      THE WHITE CEMENT SOLUTION
+    </text>
+  </g>
+</svg>
