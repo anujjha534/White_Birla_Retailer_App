@@ -555,7 +555,7 @@ export const initialLoyaltyRewards: LoyaltyRewardItem[] = [
     title: '₹5,000 Paytm Cash / UPI Wallet Transfer',
     category: 'Vouchers',
     pointsRequired: 10000,
-    image: 'https://images.unsplash.com/photo-1556742049-0a670f4a4591?auto=format&fit=crop&q=80&w=400',
+    image: 'https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&q=80&w=600',
     mrpValue: '₹5,000',
     inStock: true,
     description: 'Direct instant cash transfer to your registered Paytm phone number or bank UPI VPA.'

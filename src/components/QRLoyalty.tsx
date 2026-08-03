@@ -167,17 +167,37 @@ export const QRLoyalty: React.FC = () => {
                 className="flex flex-col justify-between overflow-hidden rounded-3xl bg-white shadow-sm border border-slate-200 hover:shadow-lg transition-all"
               >
                 <div className="p-5">
-                  <div className="relative h-40 w-full overflow-hidden rounded-2xl bg-slate-100 mb-3">
+                  <div className="relative h-44 w-full overflow-hidden rounded-2xl bg-gradient-to-br from-blue-900 via-slate-900 to-slate-950 mb-3 border border-slate-200">
                     <img
                       src={rew.image}
                       alt={rew.title}
                       className="h-full w-full object-cover"
                       referrerPolicy="no-referrer"
+                      onError={(e) => {
+                        e.currentTarget.onerror = null;
+                        e.currentTarget.src = 'https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&q=80&w=600';
+                      }}
                     />
-                    <span className="absolute top-3 left-3 rounded-lg bg-slate-900/80 backdrop-blur-md px-2.5 py-1 text-[10px] font-bold text-amber-300 uppercase">
+
+                    {/* Paytm / UPI Custom Branding Ribbon for Cash Vouchers */}
+                    {rew.id === 'rew-paytm-5000' && (
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-black/20 flex flex-col justify-between p-3 pointer-events-none">
+                        <div className="flex justify-between items-start">
+                          <span className="bg-[#002E6E] text-white px-2 py-0.5 rounded text-[10px] font-black tracking-wider uppercase border border-sky-400/30 shadow-xs">
+                            Paytm • UPI Instant
+                          </span>
+                        </div>
+                        <div className="flex items-center gap-1.5 text-amber-300 font-extrabold text-xs">
+                          <Coins className="h-4 w-4 text-amber-400" />
+                          <span>Direct Bank/Wallet Transfer</span>
+                        </div>
+                      </div>
+                    )}
+
+                    <span className="absolute top-3 left-3 rounded-lg bg-slate-900/90 backdrop-blur-md px-2.5 py-1 text-[10px] font-bold text-amber-300 uppercase border border-slate-700/50 shadow-xs">
                       {rew.category}
                     </span>
-                    <span className="absolute bottom-3 right-3 font-mono font-black text-xs bg-amber-400 text-slate-950 px-2.5 py-1 rounded-lg">
+                    <span className="absolute bottom-3 right-3 font-mono font-black text-xs bg-amber-400 text-slate-950 px-2.5 py-1 rounded-lg shadow-md">
                       {rew.pointsRequired.toLocaleString()} PTS
                     </span>
                   </div>
